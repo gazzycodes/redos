@@ -1,0 +1,7 @@
+- id: redos
+  name: redos (catastrophic-backtracking regexes)
+  description: Find ReDoS-vulnerable regular expressions in Python code.
+  entry: redos
+  language: python
+  pass_filenames: false
+  types: [python]
